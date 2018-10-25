@@ -18,17 +18,19 @@ Al ejecutar el programa el usuario podrá ver un menú con las diferentes implem
 * Agregar
 * Buscar
 * Eliminar
-* Mostrar árbol
+* Mostrar árbol.
 
-## Heap
+
+## Heap
 * Agregar Nodo
 * Eliminar Raíz
-* Mostrar árbol
+* Mostrar árbol.
 
-## Árbol de Expresión Aritmética
+
+## Árbol de Expresión Aritmética
 * Ingresar expresión
 * Mostrar árbol
-* Resolver
+* Resolver.
 
 ### Datos de entrada del programa
 * Claves para construir el heap o el árbol binario de búsqueda
@@ -73,4 +75,5 @@ int a= 5 // la variable “a” se iguala a 5.
 * Se permite que parte de los archivos sean basados en bibliografía siempre y cuando ésta se
 incluya de manera correcta y no sean copias idénticas.
 
-## NOTA: TODOS LOS ASPECTOS NO DEFINIDOS EN EL PRESENTE DOCUMENTO SERÁN RESUELTOS POR EL PROFESOR EN CONSENSO CON LOS ALUMNOS.
+### NOTA: TODOS LOS ASPECTOS NO DEFINIDOS EN EL PRESENTE DOCUMENTO SERÁN RESUELTOS POR EL PROFESOR EN CONSENSO CON LOS ALUMNOS.
+

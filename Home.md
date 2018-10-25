@@ -1,3 +1,4 @@
+
 # OBJETIVO
 ### ESTRUCTURAS DE DATOS Y ALGORITMOS II PROYECTO #2
 ### ÁRBOLES BINARIOS
@@ -5,24 +6,24 @@ Que el alumno implemente árboles binarios y que desarrolle sus habilidades en e
 DESCRIPCIÓN GENERAL
 El usuario deberá realizar un programa donde se utilicen las principales aplicaciones de árboles binarios.
 El entregable final deberá contener las siguientes implementaciones de árboles binarios.
-• Árboles binarios de búsqueda balanceados
-• Heaps
-• Árboles de expresiones aritméticas
+* Árboles binarios de búsqueda balanceados
+* Heaps
+* Árboles de expresiones aritméticas
 En la misma ejecución del programa el usuario podrá utilizar indistintamente cualquiera de las implementaciones
 CARACTERÍSTICAS
 Al ejecutar el programa el usuario podrá ver un menú con las diferentes implementaciones de árbol binario, con las opciones para cada uno.
-• Árbol binario de búsqueda
-• Agregar
-• Buscar
-• Eliminar
-• Mostrar árbol
-• Heap
-• Agregar Nodo
-• Eliminar Raíz
-• Mostrar árbol
-• Árbol de Expresión Aritmética
-• Ingresar expresión
-• Mostrar árbol • Resolver
+* Árbol binario de búsqueda
+* Agregar
+* Buscar
+* Eliminar
+* Mostrar árbol
+* Heap
+* Agregar Nodo
+* Eliminar Raíz
+* Mostrar árbol
+* Árbol de Expresión Aritmética
+* Ingresar expresión
+* Mostrar árbol • Resolver
 Datos de entrada del programa
 • Claves para construir el heap o el árbol binario de búsqueda
 • Expresión Aritmética
@@ -52,4 +53,4 @@ int a= 5 // la variable “a” se iguala a 5
 • Está estrictamente prohibido entregar programas obtenidos en internet.
 • Se permite que parte de los archivos sean basados en bibliografía siempre y cuando ésta se
 incluya de manera correcta y no sean copias idénticas.
-NOTA: TODOS LOS ASPECTOS NO DEFINIDOS EN EL PRESENTE DOCUMENTO SERÁN RESUELTOS POR EL PROFESOR EN CONSENSO CON LOS ALUMNOS.
+NOTA: TODOS LOS ASPECTOS NO DEFINIDOS EN EL PRESENTE DOCUMENTO SERÁN RESUELTOS POR EL PROFESOR EN CONSENSO CON LOS ALUMNOS.* 

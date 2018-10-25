@@ -1,7 +1,5 @@
 
-# OBJETIVO
-### ESTRUCTURAS DE DATOS Y ALGORITMOS II PROYECTO #2
-### ÁRBOLES BINARIOS
+# ÁRBOLES BINARIOS
 Que el alumno implemente árboles binarios y que desarrolle sus habilidades en el manejo de archivos y programación orientada a objetos.
 DESCRIPCIÓN GENERAL
 El usuario deberá realizar un programa donde se utilicen las principales aplicaciones de árboles binarios.
@@ -12,16 +10,16 @@ El entregable final deberá contener las siguientes implementaciones de árboles
 En la misma ejecución del programa el usuario podrá utilizar indistintamente cualquiera de las implementaciones
 CARACTERÍSTICAS
 Al ejecutar el programa el usuario podrá ver un menú con las diferentes implementaciones de árbol binario, con las opciones para cada uno.
-* Árbol binario de búsqueda
+* ### Árbol binario de búsqueda
 * Agregar
 * Buscar
 * Eliminar
 * Mostrar árbol
-* Heap
+* ### Heap
 * Agregar Nodo
 * Eliminar Raíz
 * Mostrar árbol
-* Árbol de Expresión Aritmética
+* ### Árbol de Expresión Aritmética
 * Ingresar expresión
 * Mostrar árbol • Resolver
 Datos de entrada del programa
